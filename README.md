@@ -1,7 +1,4 @@
-## Hi there 👋
-
-<!--
-**adhithi-alt/adhithi-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi there !!
 
 # 💫 About Me:
 💻 ISE student passionate about building real-time web applications<br>🔭 Built a modern Pomodoro Timer with custom time settings & break system<br>🌱 Currently Learning and improving full-stack development (React, Node.js) and ML integration<br>👯 Open to collaborating on impactful software projects<br>⚡ I focus on building practical, user-centered applications
@@ -20,4 +17,3 @@
 ---
 [![](https://visitcount.itsvg.in/api?id=adhithi-alt&icon=9&color=2)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
